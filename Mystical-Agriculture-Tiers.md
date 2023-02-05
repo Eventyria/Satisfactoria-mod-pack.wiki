@@ -1,4 +1,4 @@
-## Inferium Tier:
+## Inferium Tier
 * Air
 * Earth
 * Water
@@ -10,7 +10,7 @@
 * Deepslate
 
 
-## Prudentium Tier:
+## Prudentium Tier
 * Nature
 * Dye
 * Nether
@@ -38,7 +38,7 @@
 
 
 
-## Tertium Tier:
+## Tertium Tier
 * Iron
 * Copper
 * Nether Quartz
@@ -67,7 +67,7 @@
 
 
 
-## Imperium Tier:
+## Imperium Tier
 * Gold
 * Lapis Lazuli
 * End
@@ -102,7 +102,7 @@
 
 
 
-## Supremium Tier:
+## Supremium Tier
 * Diamond
 * Emerald
 * Netherite
@@ -116,7 +116,7 @@
 * Uraninite
 
 
-## Insanium Tier:
+## Insanium Tier
 * Nether Star
 * Dragon Egg
 * Gaia Spirit
